@@ -23,8 +23,8 @@
      "status": ""
     },
     {
-     "name": "Derrick Henry",
-     "nfl_team": "Bal",
+     "name": "Tyler Allgeier",
+     "nfl_team": "Ari",
      "positions": "RB",
      "slot": "RB",
      "status": ""
@@ -37,11 +37,11 @@
      "status": ""
     },
     {
-     "name": "Antonio Williams",
-     "nfl_team": "Was",
+     "name": "Rome Odunze",
+     "nfl_team": "Chi",
      "positions": "WR",
      "slot": "WR",
-     "status": "D"
+     "status": ""
     },
     {
      "name": "Travis Kelce",
@@ -58,9 +58,16 @@
      "status": ""
     },
     {
-     "name": "Rome Odunze",
-     "nfl_team": "Chi",
-     "positions": "WR",
+     "name": "Sione Vaki",
+     "nfl_team": "Det",
+     "positions": "RB",
+     "slot": "BN",
+     "status": ""
+    },
+    {
+     "name": "Derrick Henry",
+     "nfl_team": "Bal",
+     "positions": "RB",
      "slot": "BN",
      "status": ""
     },
@@ -72,32 +79,25 @@
      "status": ""
     },
     {
-     "name": "Tyler Allgeier",
-     "nfl_team": "Ari",
-     "positions": "RB",
-     "slot": "BN",
-     "status": ""
-    },
-    {
-     "name": "Sione Vaki",
-     "nfl_team": "Det",
-     "positions": "RB",
-     "slot": "BN",
-     "status": ""
-    },
-    {
-     "name": "Malik Washington",
-     "nfl_team": "Mia",
-     "positions": "WR",
-     "slot": "BN",
-     "status": "IR"
-    },
-    {
      "name": "Xavier Hutchinson",
      "nfl_team": "Hou",
      "positions": "WR",
      "slot": "BN",
      "status": ""
+    },
+    {
+     "name": "Brandon Aiyuk",
+     "nfl_team": "Was",
+     "positions": "WR",
+     "slot": "BN",
+     "status": "NA"
+    },
+    {
+     "name": "Cooper Kupp",
+     "nfl_team": "Sea",
+     "positions": "WR",
+     "slot": "BN",
+     "status": "Q"
     },
     {
      "name": "Evan McPherson",
@@ -184,7 +184,7 @@
      "nfl_team": "Hou",
      "positions": "WR",
      "slot": "BN",
-     "status": ""
+     "status": "Q"
     },
     {
      "name": "Brian Thomas Jr.",
@@ -212,7 +212,7 @@
      "nfl_team": "Car",
      "positions": "RB",
      "slot": "BN",
-     "status": "IR-R"
+     "status": ""
     },
     {
      "name": "Chase McLaughlin",
@@ -271,14 +271,7 @@
      "nfl_team": "Sea",
      "positions": "RB",
      "slot": "RB",
-     "status": ""
-    },
-    {
-     "name": "Rashee Rice",
-     "nfl_team": "KC",
-     "positions": "WR",
-     "slot": "WR",
-     "status": ""
+     "status": "Q"
     },
     {
      "name": "Germie Bernard",
@@ -288,25 +281,46 @@
      "status": ""
     },
     {
-     "name": "Colston Loveland",
-     "nfl_team": "Chi",
-     "positions": "TE",
-     "slot": "TE",
-     "status": "O"
-    },
-    {
      "name": "KC Concepcion Jr.",
      "nfl_team": "Cle",
      "positions": "WR",
+     "slot": "WR",
+     "status": ""
+    },
+    {
+     "name": "Tyler Higbee",
+     "nfl_team": "LAR",
+     "positions": "TE",
+     "slot": "TE",
+     "status": ""
+    },
+    {
+     "name": "Kyle Monangai",
+     "nfl_team": "Chi",
+     "positions": "RB",
      "slot": "W/R/T",
      "status": ""
+    },
+    {
+     "name": "Rashee Rice",
+     "nfl_team": "KC",
+     "positions": "WR",
+     "slot": "BN",
+     "status": ""
+    },
+    {
+     "name": "Colston Loveland",
+     "nfl_team": "Chi",
+     "positions": "TE",
+     "slot": "BN",
+     "status": "O"
     },
     {
      "name": "Deebo Samuel Sr.",
      "nfl_team": "SF",
      "positions": "WR",
      "slot": "BN",
-     "status": "Q"
+     "status": "O"
     },
     {
      "name": "Austin Ekeler",
@@ -316,29 +330,15 @@
      "status": ""
     },
     {
-     "name": "Kyle Monangai",
-     "nfl_team": "Chi",
-     "positions": "RB",
-     "slot": "BN",
-     "status": ""
-    },
-    {
-     "name": "Tyler Higbee",
-     "nfl_team": "LAR",
-     "positions": "TE",
-     "slot": "BN",
-     "status": "Q"
-    },
-    {
      "name": "Jeremiyah Love",
      "nfl_team": "Ari",
      "positions": "RB",
      "slot": "BN",
-     "status": "IR"
+     "status": "IR-R"
     },
     {
-     "name": "Spencer Shrader",
-     "nfl_team": "Ind",
+     "name": "Justin Tucker",
+     "nfl_team": "KC",
      "positions": "K",
      "slot": "K",
      "status": ""
@@ -365,7 +365,7 @@
    "manager": "Jason (co-manager: tom)",
    "record": "9-3-0",
    "rank": 2,
-   "faab": 19,
+   "faab": 18,
    "players": [
     {
      "name": "Dak Prescott",
@@ -386,7 +386,7 @@
      "nfl_team": "LAR",
      "positions": "RB",
      "slot": "RB",
-     "status": "Q"
+     "status": ""
     },
     {
      "name": "Jordyn Tyson",
@@ -403,24 +403,17 @@
      "status": ""
     },
     {
-     "name": "Dallas Goedert",
-     "nfl_team": "Phi",
+     "name": "Greg Dulcich",
+     "nfl_team": "Mia",
      "positions": "TE",
      "slot": "TE",
-     "status": "Q"
+     "status": ""
     },
     {
      "name": "Khalil Shakir",
      "nfl_team": "Buf",
      "positions": "WR",
      "slot": "W/R/T",
-     "status": ""
-    },
-    {
-     "name": "Alvin Kamara",
-     "nfl_team": "NO",
-     "positions": "RB",
-     "slot": "BN",
      "status": ""
     },
     {
@@ -466,11 +459,11 @@
      "status": ""
     },
     {
-     "name": "Quinnen Williams",
-     "nfl_team": "Dal",
-     "positions": "DL,DT",
+     "name": "Jeremiah Trotter Jr.",
+     "nfl_team": "Phi",
+     "positions": "LB",
      "slot": "D",
-     "status": "Q"
+     "status": ""
     },
     {
      "name": "Carson Schwesinger",
@@ -478,6 +471,13 @@
      "positions": "LB",
      "slot": "LB",
      "status": ""
+    },
+    {
+     "name": "Quinnen Williams",
+     "nfl_team": "Dal",
+     "positions": "DL,DT",
+     "slot": "BN",
+     "status": "Q"
     }
    ]
   },
@@ -529,13 +529,20 @@
      "nfl_team": "Cle",
      "positions": "TE",
      "slot": "TE",
-     "status": ""
+     "status": "Q"
     },
     {
      "name": "Quinshon Judkins",
      "nfl_team": "Cle",
      "positions": "RB",
      "slot": "W/R/T",
+     "status": ""
+    },
+    {
+     "name": "Chig Okonkwo",
+     "nfl_team": "Was",
+     "positions": "TE",
+     "slot": "BN",
      "status": ""
     },
     {
@@ -549,13 +556,6 @@
      "name": "Breece Hall",
      "nfl_team": "NYJ",
      "positions": "RB",
-     "slot": "BN",
-     "status": ""
-    },
-    {
-     "name": "Chig Okonkwo",
-     "nfl_team": "Was",
-     "positions": "TE",
      "slot": "BN",
      "status": ""
     },
@@ -578,7 +578,7 @@
      "nfl_team": "Den",
      "positions": "RB",
      "slot": "BN",
-     "status": ""
+     "status": "NA"
     },
     {
      "name": "Tyler Bass",
@@ -592,12 +592,12 @@
      "nfl_team": "Cin",
      "positions": "LB",
      "slot": "D",
-     "status": ""
+     "status": "Q"
     },
     {
-     "name": "Roquan Smith",
-     "nfl_team": "Bal",
-     "positions": "LB",
+     "name": "Andrew Van Ginkel",
+     "nfl_team": "Min",
+     "positions": "LB,DE",
      "slot": "LB",
      "status": ""
     }
@@ -616,7 +616,7 @@
      "nfl_team": "Chi",
      "positions": "QB",
      "slot": "QB",
-     "status": "Q"
+     "status": ""
     },
     {
      "name": "Rhamondre Stevenson",
@@ -644,7 +644,7 @@
      "nfl_team": "GB",
      "positions": "WR",
      "slot": "WR",
-     "status": ""
+     "status": "Q"
     },
     {
      "name": "Kyle Pitts Sr.",
@@ -658,14 +658,14 @@
      "nfl_team": "Phi",
      "positions": "RB",
      "slot": "W/R/T",
-     "status": "Q"
+     "status": ""
     },
     {
      "name": "Chimere Dike",
      "nfl_team": "Ten",
      "positions": "WR",
      "slot": "BN",
-     "status": ""
+     "status": "O"
     },
     {
      "name": "Mike Gesicki",
@@ -748,22 +748,22 @@
      "status": ""
     },
     {
-     "name": "Bhayshul Tuten",
+     "name": "Chris Rodriguez Jr.",
      "nfl_team": "Jax",
      "positions": "RB",
      "slot": "RB",
-     "status": "Q"
-    },
-    {
-     "name": "Malik Nabers",
-     "nfl_team": "NYG",
-     "positions": "WR",
-     "slot": "WR",
      "status": ""
     },
     {
      "name": "Nico Collins",
      "nfl_team": "Hou",
+     "positions": "WR",
+     "slot": "WR",
+     "status": ""
+    },
+    {
+     "name": "George Pickens",
+     "nfl_team": "Dal",
      "positions": "WR",
      "slot": "WR",
      "status": ""
@@ -776,29 +776,22 @@
      "status": ""
     },
     {
-     "name": "George Pickens",
-     "nfl_team": "Dal",
+     "name": "Malik Nabers",
+     "nfl_team": "NYG",
      "positions": "WR",
      "slot": "W/R/T",
-     "status": ""
+     "status": "Q"
     },
     {
-     "name": "Chris Rodriguez Jr.",
+     "name": "Bhayshul Tuten",
      "nfl_team": "Jax",
      "positions": "RB",
      "slot": "BN",
-     "status": ""
+     "status": "O"
     },
     {
      "name": "Emmett Johnson",
      "nfl_team": "KC",
-     "positions": "RB",
-     "slot": "BN",
-     "status": ""
-    },
-    {
-     "name": "Rachaad White",
-     "nfl_team": "Was",
      "positions": "RB",
      "slot": "BN",
      "status": ""
@@ -811,22 +804,29 @@
      "status": ""
     },
     {
-     "name": "Brenton Strange",
-     "nfl_team": "Jax",
+     "name": "Colby Parkinson",
+     "nfl_team": "LAR",
      "positions": "TE",
      "slot": "BN",
-     "status": "Q"
+     "status": ""
     },
     {
-     "name": "Matthew Stafford",
-     "nfl_team": "LAR",
+     "name": "Sam Darnold",
+     "nfl_team": "Sea",
      "positions": "QB",
      "slot": "BN",
      "status": ""
     },
     {
-     "name": "Ryan Fitzgerald",
-     "nfl_team": "Car",
+     "name": "Devin Singletary",
+     "nfl_team": "NYG",
+     "positions": "RB",
+     "slot": "BN",
+     "status": ""
+    },
+    {
+     "name": "Jason Myers",
+     "nfl_team": "Sea",
      "positions": "K",
      "slot": "K",
      "status": ""
@@ -853,7 +853,7 @@
    "manager": "Steve",
    "record": "3-9-0",
    "rank": 11,
-   "faab": 7,
+   "faab": 6,
    "players": [
     {
      "name": "Bo Nix",
@@ -895,7 +895,7 @@
      "nfl_team": "Pit",
      "positions": "TE",
      "slot": "TE",
-     "status": ""
+     "status": "Q"
     },
     {
      "name": "Caleb Douglas",
@@ -940,8 +940,8 @@
      "status": "O"
     },
     {
-     "name": "Chad Ryland",
-     "nfl_team": "Ari",
+     "name": "Drew Stevens",
+     "nfl_team": "Was",
      "positions": "K",
      "slot": "K",
      "status": ""
@@ -958,7 +958,7 @@
      "nfl_team": "Sea",
      "positions": "LB",
      "slot": "LB",
-     "status": ""
+     "status": "Q"
     },
     {
      "name": "Nakobe Dean",
@@ -1006,11 +1006,11 @@
      "status": "Q"
     },
     {
-     "name": "Tee Higgins",
-     "nfl_team": "Cin",
+     "name": "Jameson Williams",
+     "nfl_team": "Det",
      "positions": "WR",
      "slot": "WR",
-     "status": "Q"
+     "status": ""
     },
     {
      "name": "Isaiah Likely",
@@ -1024,19 +1024,19 @@
      "nfl_team": "SF",
      "positions": "WR",
      "slot": "W/R/T",
-     "status": ""
+     "status": "Q"
+    },
+    {
+     "name": "Tee Higgins",
+     "nfl_team": "Cin",
+     "positions": "WR",
+     "slot": "BN",
+     "status": "Q"
     },
     {
      "name": "Chase Brown",
      "nfl_team": "Cin",
      "positions": "RB",
-     "slot": "BN",
-     "status": ""
-    },
-    {
-     "name": "Jameson Williams",
-     "nfl_team": "Det",
-     "positions": "WR",
      "slot": "BN",
      "status": ""
     },
@@ -1128,8 +1128,8 @@
      "status": ""
     },
     {
-     "name": "Pat Bryant",
-     "nfl_team": "Den",
+     "name": "Josh Cameron",
+     "nfl_team": "Jax",
      "positions": "WR",
      "slot": "WR",
      "status": ""
@@ -1142,22 +1142,22 @@
      "status": ""
     },
     {
-     "name": "Ladd McConkey",
-     "nfl_team": "LAC",
+     "name": "Stefon Diggs",
+     "nfl_team": "Was",
      "positions": "WR",
      "slot": "W/R/T",
      "status": ""
     },
     {
-     "name": "Stefon Diggs",
-     "nfl_team": "Was",
+     "name": "Ladd McConkey",
+     "nfl_team": "LAC",
      "positions": "WR",
      "slot": "BN",
      "status": ""
     },
     {
-     "name": "Ryan Flournoy",
-     "nfl_team": "Dal",
+     "name": "Pat Bryant",
+     "nfl_team": "Den",
      "positions": "WR",
      "slot": "BN",
      "status": ""
@@ -1219,7 +1219,7 @@
    "manager": "Ken",
    "record": "9-3-0",
    "rank": 1,
-   "faab": 37,
+   "faab": 16,
    "players": [
     {
      "name": "Jayden Daniels",
@@ -1229,15 +1229,15 @@
      "status": ""
     },
     {
-     "name": "Cam Skattebo",
-     "nfl_team": "NYG",
-     "positions": "RB",
-     "slot": "RB",
-     "status": "Q"
-    },
-    {
      "name": "Christian McCaffrey",
      "nfl_team": "SF",
+     "positions": "RB",
+     "slot": "RB",
+     "status": ""
+    },
+    {
+     "name": "Jacory Croskey-Merritt",
+     "nfl_team": "Was",
      "positions": "RB",
      "slot": "RB",
      "status": ""
@@ -1254,7 +1254,7 @@
      "nfl_team": "Ten",
      "positions": "WR",
      "slot": "WR",
-     "status": ""
+     "status": "Q"
     },
     {
      "name": "Trey McBride",
@@ -1271,11 +1271,18 @@
      "status": ""
     },
     {
+     "name": "Cam Skattebo",
+     "nfl_team": "NYG",
+     "positions": "RB",
+     "slot": "BN",
+     "status": "O"
+    },
+    {
      "name": "Parker Washington",
      "nfl_team": "Jax",
      "positions": "WR",
      "slot": "BN",
-     "status": "Q"
+     "status": "O"
     },
     {
      "name": "Jalen Coker",
@@ -1285,20 +1292,6 @@
      "status": ""
     },
     {
-     "name": "Tyler Shough",
-     "nfl_team": "NO",
-     "positions": "QB",
-     "slot": "BN",
-     "status": "O"
-    },
-    {
-     "name": "Kenny Gainwell",
-     "nfl_team": "TB",
-     "positions": "RB",
-     "slot": "BN",
-     "status": "Q"
-    },
-    {
      "name": "Kaelon Black",
      "nfl_team": "SF",
      "positions": "RB",
@@ -1306,11 +1299,18 @@
      "status": ""
     },
     {
-     "name": "Jacory Croskey-Merritt",
-     "nfl_team": "Was",
-     "positions": "RB",
+     "name": "Joe Milton",
+     "nfl_team": "Phi",
+     "positions": "QB",
      "slot": "BN",
      "status": ""
+    },
+    {
+     "name": "Brenton Strange",
+     "nfl_team": "Jax",
+     "positions": "TE",
+     "slot": "BN",
+     "status": "O"
     },
     {
      "name": "Brandon Aubrey",
@@ -1324,7 +1324,7 @@
      "nfl_team": "Hou",
      "positions": "DE",
      "slot": "D",
-     "status": "Q"
+     "status": ""
     },
     {
      "name": "Greg Rousseau",
@@ -1407,13 +1407,6 @@
      "status": ""
     },
     {
-     "name": "Gunnar Helm",
-     "nfl_team": "Ten",
-     "positions": "TE",
-     "slot": "BN",
-     "status": ""
-    },
-    {
      "name": "Jakobi Meyers",
      "nfl_team": "Jax",
      "positions": "WR",
@@ -1453,6 +1446,13 @@
      "nfl_team": "SF",
      "positions": "LB",
      "slot": "LB",
+     "status": ""
+    },
+    {
+     "name": "Mike Green",
+     "nfl_team": "Bal",
+     "positions": "LB,DE",
+     "slot": "BN",
      "status": ""
     }
    ]
